@@ -9,7 +9,7 @@ repositories you pick instead.
 
 ![The Herdr window, with the pull request sidebar at the top of the right-hand column. Titled Your pull requests, 7, it has tabs for All, api, design-system, docs, shop and web with their counts, a search box, and the filters Ready to review, All, Mine, Review and Drafts. The list is grouped by the state of the checks: Failing, design-system#88 Tokens for the dark theme; Running, api#1203 Add retries to the webhook client and web#133 Fix the cart total when a coupon expires; Passing, shop#128 Fix the flaky checkout test (Ready to merge), web#131 Release notes for 2.4 (Auto-merge, Approved) and api#1201 Rate-limit the public API per key (Your review); No checks, docs#57 Document the v2 webhooks. Each row has its state mark, repository and number, title and how long ago it was updated, and under that the author's avatar, a size tag such as M, tags such as New and Needs review, and one square per check, red failed, amber running, green passed. Below it in the same column, the CPU, memory and temperatures with Claude Code as the busiest terminal, then the servers running on ports 5173 and 5432. On the left, the Sessions sidebar lists the agents on this computer and on studio by state; in the middle, Claude Code works on Speed up the checkout page under a header with its model, context and limits. In the bottom right corner, two notifications: Fix the flaky checkout test finished in 4m 12s, and Rotate the API signing keys needs permission. The rest of the window is dimmed. The sessions, repositories and people are made up.](preview.png)
 
-*Around it: the [Sessions sidebar](https://github.com/jeffarese/herdr-agents-sidebar) on the left, a pane header with the model and limits over Claude Code, [stats](https://github.com/jeffarese/herdr-stats-mod) and what's running below the pull requests, and two notifications in the corner. Every session in it is made up.*
+*Around it: the sessions sidebar on the left, a pane header with the model and limits over Claude Code, [stats](https://github.com/jeffarese/herdr-stats-mod) and what's running below the pull requests, and two notifications in the corner. Every session in it is made up.*
 
 Your pull requests, the ones waiting on your review and the ones whose checks just broke, in
 one list beside your terminals and agents, refreshed while you work. Click a row to see its
@@ -224,7 +224,6 @@ sh docs/demo/showcase-shots.sh    # the pictures, on the showcase stage
 
 The pictures above are one Herdr window with these mods running together:
 
-- [Sessions sidebar](https://github.com/jeffarese/herdr-agents-sidebar): every agent and shell on all your machines in one sidebar, with sub-agents and background work.
 - [Stats](https://github.com/jeffarese/herdr-stats-mod): CPU, memory, GPU, network and temperatures beside your terminals, and which agent is using them.
 - [Quick switcher](https://github.com/jeffarese/herdr-bar-mod): ⌘K to any agent, tab, pane or space on every machine.
 - [Mod hub](https://github.com/jeffarese/herdr-mod-hub): browse the gallery, read a mod's code before installing it, and manage your mods.
